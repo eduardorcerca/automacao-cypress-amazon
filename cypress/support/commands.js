@@ -1,0 +1,1 @@
+// Comandos personalizados e reutilizáveis do Cypress.

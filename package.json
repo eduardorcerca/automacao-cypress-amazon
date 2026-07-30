@@ -1,0 +1,23 @@
+{
+  "name": "automacao-cypress-amazon",
+  "version": "1.0.0",
+  "description": "Automacao web da Amazon Brasil com Cypress Cucumber e JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:chrome": "cypress run --browser chrome",
+    "cy:firefox": "cypress run --browser firefox",
+    "cy:edge": "cypress run --browser edge"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^26.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^15.19.0",
+    "esbuild": "^0.28.1"
+  }
+}

@@ -1,0 +1,31 @@
+# Dependências
+node_modules/
+
+# Cypress
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Relatórios
+reports/
+cucumber-report.html
+*.json.log
+
+# Variáveis locais
+.env
+cypress.env.json
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
